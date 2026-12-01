@@ -32,8 +32,6 @@ Durante una partida es habitual pasar por alto habilidades pasivas, auras, regla
 
 ## 📸 Capturas de Pantalla
 
-> *Añade aquí 3 o 4 capturas tomadas desde tu dispositivo físico dentro de una carpeta `screenshots/` en la raíz del repositorio:*
-
 | Menú Principal | Modo Partida (Fases y CP/VP) | Gestión de Ejército |
 | :---: | :---: | :---: |
 | ![Menú](screenshots/menu.png) | ![Jugar](screenshots/jugar.png) | ![Ejercito](screenshots/ejercito.png) |
