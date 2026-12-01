@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/WahaScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <TextView
+            style="@style/WahaSectionHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATOS GENERALES" />
+
+        <EditText
+            android:id="@+id/etNombreTropa"
+            style="@style/WahaInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre de la unidad (ej: Legionaries)" />
+
+        <EditText
+            android:id="@+id/etPuntosTropa"
+            style="@style/WahaInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Puntos (ej: 90)"
+            android:inputType="number" />
+
+        <!-- Estadísticas M, T, SV, W, LD, OC -->
+        <TextView
+            style="@style/WahaSectionHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESTADÍSTICAS" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etM"
+                style="@style/WahaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="M" />
+
+            <EditText
+                android:id="@+id/etT"
+                style="@style/WahaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="T" />
+
+            <EditText
+                android:id="@+id/etSv"
+                style="@style/WahaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="SV" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etW"
+                style="@style/WahaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="W" />
+
+            <EditText
+                android:id="@+id/etLd"
+                style="@style/WahaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="LD" />
+
+            <EditText
+                android:id="@+id/etOc"
+                style="@style/WahaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="OC" />
+        </LinearLayout>
+
+        <!-- Salvación Invulnerable -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <CheckBox
+                android:id="@+id/cbTieneInvu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¿Tiene Invu?"
+                android:textColor="@color/text_primary" />
+
+            <EditText
+                android:id="@+id/etValorInvu"
+                style="@style/WahaInput"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginBottom="0dp"
+                android:hint="Ej: 4+"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etKeywords"
+            style="@style/WahaInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Keywords (ej: INFANTRY, CHAOS, BATTLELINE)" />
+
+        <!-- Sección Armas -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/WahaSectionHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginTop="0dp"
+                android:text="ARMAS" />
+
+            <Button
+                android:id="@+id/btnAnadirArma"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+ Arma" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/contenedorArmas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- Sección Habilidades -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/WahaSectionHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginTop="0dp"
+                android:text="HABILIDADES" />
+
+            <Button
+                android:id="@+id/btnAnadirHabilidad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+ Habilidad" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/contenedorHabilidades"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/btnGuardarTropa"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="Guardar Tropa"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

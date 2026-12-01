@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/WahaScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Barra superior: Selector de ejército -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <Spinner
+            android:id="@+id/spinnerEjercitos"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@color/bg_input" />
+
+        <Button
+            android:id="@+id/btnNuevoEjercito"
+            style="@style/WahaSquareButton"
+            android:text="+"
+            android:layout_marginStart="8dp" />
+
+        <Button
+            android:id="@+id/btnBorrarEjercito"
+            style="@style/WahaSquareButton"
+            android:backgroundTint="@color/btn_danger"
+            android:text="X"
+            android:layout_marginStart="6dp" />
+    </LinearLayout>
+
+    <!-- Lista de tropas -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTropas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Barra inferior: Puntos totales y botón añadir tropa -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="12dp">
+
+        <TextView
+            android:id="@+id/tvPuntosTotales"
+            style="@style/WahaItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Puntos: 0"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnReglasEjercito"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:text="Facción" />
+
+        <Button
+            android:id="@+id/btnAnadirTropa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Tropa" />
+
+        <Button
+            android:id="@+id/btnBackup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="@color/bg_input"
+            android:text="Backup"
+            android:textColor="@color/text_primary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etNombreEst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre de la estratagema" />
+
+        <EditText
+            android:id="@+id/etCosteCp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Coste en CP (ej: 1)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etQuienUsa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quién puede usarla (ej: Unidad INFANTRY)" />
+
+        <EditText
+            android:id="@+id/etDescEst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción (qué hace)"
+            android:minLines="3" />
+
+        <CheckBox
+            android:id="@+id/cbEsGenerica"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Es genérica (disponible para todos los ejércitos)" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="¿En qué turno se usa?"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgTurnoEst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbEstPropio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Propio"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbEstRival"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rival" />
+
+            <RadioButton
+                android:id="@+id/rbEstAmbos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ambos" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Fases donde se activa:"
+            android:textStyle="bold" />
+
+        <CheckBox android:id="@+id/cbEstInicio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Inicio de turno" />
+        <CheckBox android:id="@+id/cbEstComando" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Comando" />
+        <CheckBox android:id="@+id/cbEstMovimiento" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Movimiento" />
+        <CheckBox android:id="@+id/cbEstDisparo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Disparo" />
+        <CheckBox android:id="@+id/cbEstCarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Carga" />
+        <CheckBox android:id="@+id/cbEstPelea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Pelea" />
+        <CheckBox android:id="@+id/cbEstFin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fin de turno" />
+
+    </LinearLayout>
+</ScrollView>

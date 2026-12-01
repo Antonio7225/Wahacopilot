@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/WahaScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvTituloApp"
+        style="@style/WahaTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WAHA GUIDE"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/btnJugar"
+        style="@style/WahaMenuButton"
+        android:text="Jugar" />
+
+    <Button
+        android:id="@+id/btnEjercito"
+        style="@style/WahaMenuButton"
+        android:text="Ejército" />
+
+    <Button
+        android:id="@+id/btnEstratagemas"
+        style="@style/WahaMenuButton"
+        android:text="Estratagemas" />
+
+    <Button
+        android:id="@+id/btnCore"
+        style="@style/WahaMenuButton"
+        android:text="Core"
+        android:layout_marginBottom="0dp" />
+
+</LinearLayout>

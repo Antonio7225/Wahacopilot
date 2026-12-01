@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Negro puro (para la Splash Screen) -->
+    <color name="black">#000000</color>
+
+    <!-- Fondos -->
+    <color name="bg_app">#181818</color>
+    <color name="bg_card">#242424</color>
+    <color name="bg_input">#303030</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+    <color name="text_muted">#9E9E9E</color>
+
+    <!-- Acentos y acciones -->
+    <color name="accent_primary">#8B1515</color>      <!-- Rojo carmesí de las cabeceras -->
+    <color name="accent_secondary">#A0B4C8</color>    <!-- Azul acero de las columnas -->
+    <color name="btn_danger">#B71C1C</color>          <!-- Rojo más vivo para borrar/reset -->
+</resources>

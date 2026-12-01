@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etNombreHab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre de la habilidad" />
+
+        <EditText
+            android:id="@+id/etDescHab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción"
+            android:minLines="2" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="¿En qué turno se usa?"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgTurnoHab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbPropio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Propio"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbRival"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rival" />
+
+            <RadioButton
+                android:id="@+id/rbAmbos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ambos" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Fases donde se activa:"
+            android:textStyle="bold" />
+
+        <CheckBox android:id="@+id/cbFaseInicio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Inicio de turno" />
+        <CheckBox android:id="@+id/cbFaseComando" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Comando" />
+        <CheckBox android:id="@+id/cbFaseMovimiento" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Movimiento" />
+        <CheckBox android:id="@+id/cbFaseDisparo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Disparo" />
+        <CheckBox android:id="@+id/cbFaseCarga" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Carga" />
+        <CheckBox android:id="@+id/cbFasePelea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fase de Pelea" />
+        <CheckBox android:id="@+id/cbFaseFin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fin de turno" />
+
+    </LinearLayout>
+</ScrollView>

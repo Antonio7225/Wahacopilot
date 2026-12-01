@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/WahaCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="8dp">
+
+    <!-- Cabecera de la fase -->
+    <LinearLayout
+        android:id="@+id/layoutCabeceraFase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvTituloFase"
+            style="@style/WahaItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Fase de Comando" />
+
+        <TextView
+            android:id="@+id/tvResumenFase"
+            style="@style/WahaAccentText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:text="0 hab | 0 est" />
+    </LinearLayout>
+
+    <!-- Contenido desplegable -->
+    <LinearLayout
+        android:id="@+id/layoutContenidoFase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:paddingTop="10dp">
+
+        <TextView
+            android:id="@+id/tvDescFase"
+            style="@style/WahaMutedText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            style="@style/WahaSectionHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="HABILIDADES ACTIVAS" />
+
+        <TextView
+            android:id="@+id/tvHabilidadesFase"
+            style="@style/WahaBodyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            style="@style/WahaSectionHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="ESTRATAGEMAS (PULSA PARA USAR)" />
+
+        <LinearLayout
+            android:id="@+id/llContenedorEstratagemas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</LinearLayout>

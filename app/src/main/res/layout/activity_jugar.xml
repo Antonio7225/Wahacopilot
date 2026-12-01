@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/WahaScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Fila 1: Selector de ejército y Reset -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <Spinner
+            android:id="@+id/spinnerEjercitoJugar"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:background="@color/bg_input" />
+
+        <Button
+            android:id="@+id/btnResetPartida"
+            style="@style/WahaDangerButton"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:text="Reset" />
+    </LinearLayout>
+
+    <!-- Fila 2: Contadores de Ronda y CP -->
+    <LinearLayout
+        style="@style/WahaCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/tvRonda"
+            style="@style/WahaItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Turno: 1" />
+
+        <Button
+            android:id="@+id/btnMenosCp"
+            style="@style/WahaSquareButton"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:text="-" />
+
+        <TextView
+            android:id="@+id/tvCp"
+            style="@style/WahaAccentText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="12dp"
+            android:text="0 CP" />
+
+        <Button
+            android:id="@+id/btnMasCp"
+            style="@style/WahaSquareButton"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:text="+" />
+    </LinearLayout>
+
+    <!-- Fila 2b: Puntos de Victoria (VP) Propios y Rival -->
+    <LinearLayout
+        style="@style/WahaCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/btnMenosVpPropio"
+            style="@style/WahaSquareButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:text="-" />
+
+        <TextView
+            android:id="@+id/tvVpPropio"
+            style="@style/WahaItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="VP: 0" />
+
+        <Button
+            android:id="@+id/btnMasVpPropio"
+            style="@style/WahaSquareButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="12dp"
+            android:text="+" />
+
+        <Button
+            android:id="@+id/btnMenosVpRival"
+            style="@style/WahaSquareButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:text="-" />
+
+        <TextView
+            android:id="@+id/tvVpRival"
+            style="@style/WahaItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Rival: 0" />
+
+        <Button
+            android:id="@+id/btnMasVpRival"
+            style="@style/WahaSquareButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:text="+" />
+    </LinearLayout>
+
+    <!-- Fila 3: Modo Propio/Rival, Pasar turno y Bajas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/btnCambiarModo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Modo: PROPIO" />
+
+        <Button
+            android:id="@+id/btnPasarTurno"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Pasar (+1 CP)" />
+
+        <Button
+            android:id="@+id/btnBajas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bajas" />
+    </LinearLayout>
+
+    <!-- Lista de las 7 fases -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvFases"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Accesos rápidos sin salir de la partida -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="8dp">
+
+        <Button
+            android:id="@+id/btnIrEjercito"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:textSize="12sp"
+            android:text="Ejército" />
+
+        <Button
+            android:id="@+id/btnIrEstratagemas"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:textSize="12sp"
+            android:text="Estrat." />
+
+        <Button
+            android:id="@+id/btnIrCore"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="12sp"
+            android:text="Core" />
+    </LinearLayout>
+
+</LinearLayout>
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/WahaScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Filtro por ejército -->
+    <Spinner
+        android:id="@+id/spinnerFiltroEjercito"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/bg_input"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Lista de estratagemas -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvEstratagemas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Botón añadir -->
+    <Button
+        android:id="@+id/btnAnadirEstratagema"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="+ Estratagema" />
+
+</LinearLayout>
